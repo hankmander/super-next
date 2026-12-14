@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      jquery:
+        specifier: ~3.2.0
+        version: 3.2.0
       next:
         specifier: 16.5.1
         version: 16.5.1(@babel/core@7.29.19)(@types/node@20.19.43)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -1436,6 +1439,10 @@ packages:
   jiti@2.7.0:
     resolution: {integrity: sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ==}
     hasBin: true
+
+  jquery@3.2.0:
+    resolution: {integrity: sha512-WsYJ4O1VHy0/8YeiMw0+DrRgqxQK9yzzem/kELh5abmIIm6aKd+6xq719wv5n07yPgV1jYydLpdyCjUQsBd4CA==}
+    deprecated: This version is deprecated. Please upgrade to the latest version or find support at https://www.herodevs.com/support/jquery-nes or https://tuxcare.com/lp/click-jquery-support/.
 
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
@@ -3483,6 +3490,8 @@ snapshots:
       set-function-name: 2.0.2
 
   jiti@2.7.0: {}
+
+  jquery@3.2.0: {}
 
   js-tokens@4.0.0: {}
 
