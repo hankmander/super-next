@@ -8,6 +8,12 @@ importers:
 
   .:
     dependencies:
+      jsonwebtoken:
+        specifier: ~1.3.0
+        version: 1.3.0
+      momentjs:
+        specifier: ^1.1.17
+        version: 1.1.17
       next:
         specifier: 16.5.1
         version: 16.5.1(@babel/core@7.29.19)(@types/node@20.19.43)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -883,6 +889,9 @@ packages:
     resolution: {integrity: sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==}
     engines: {node: 18 || 20 || >=22}
 
+  base64url@0.0.6:
+    resolution: {integrity: sha512-Nm33N5/uniFmlIxqu7wyfwUkAVhKdlY4wFHAnT6P+TJxPoaIASuAN7uyS1wUPsRTiv8yCT93p5P54txD7PRkVg==}
+
   baseline-browser-mapping@2.11.44:
     resolution: {integrity: sha512-PLpJYAY52EQ4M5wQLvf3P4xUN5YkMKgvSj4blxNwUphH7AqgHzXSscLg1xGVHJp0Q7bWAONvTQ8NjUo3R5ERIw==}
     engines: {node: '>=6.0.0'}
@@ -1460,9 +1469,20 @@ packages:
     engines: {node: '>=6'}
     hasBin: true
 
+  jsonwebtoken@1.3.0:
+    resolution: {integrity: sha512-W8+0E18LspD4DhMLZVvWc4odyH0zjs5c5kVNfCQDaJrDwlmjEwvc8F/QZD7po83i9Ij1Yvfx7AaCl6rRlMOjtg==}
+    deprecated: Critical vulnerability fix in v5.0.0. See https://auth0.com/blog/2015/03/31/critical-vulnerabilities-in-json-web-token-libraries/
+
   jsx-ast-utils@3.3.5:
     resolution: {integrity: sha512-ZZow9HBI5O6EPgSJLUb8n2NKgmVWTwCvHGwFuJlMjvLFqlGG6pjirPhtdsseaLZjSibD8eegzmYpUZwoIlj2cQ==}
     engines: {node: '>=4.0'}
+
+  jwa@0.0.1:
+    resolution: {integrity: sha512-V7zCfMU2IUZNABSan5M+1NlO3rVn/2ukPLHP1d6zN/1Yyajhe8mGC1dr6Zj1rCVme5sULI40BwcxhFueV39iIw==}
+
+  jws@0.2.6:
+    resolution: {integrity: sha512-ZjMgMG4UIf1KKjjYY4fKdB6X9W5fyrkFCTC35XgsrIvQGk088xiwGSsGI88e9oadSp+yZ/aRVQ7Cy1CS4SC/hA==}
+    deprecated: 'Security update: Versions below 3.0.0 are deprecated.'
 
   keyv@5.6.0:
     resolution: {integrity: sha512-CYDD3SOtsHtyXeEORYRx2qBtpDJFjRTGXUtmNEMGyzYOKj1TE3tycdlho7kA1Ufx9OYWZzg52QFBGALTirzDSw==}
@@ -1587,6 +1607,10 @@ packages:
 
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
+
+  momentjs@1.1.17:
+    resolution: {integrity: sha512-oE3DLJZjwwcGGytAPOPu90dzMtH9lqeVc+x5bPNklalnQCrSzi0i4loHYfMa/puN0taSLXA0si0Ln/SOt7f2vg==}
+    deprecated: 'WARNING: The correct package name for Moment.js is ''moment'', not ''momentjs''.'
 
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
@@ -2755,6 +2779,8 @@ snapshots:
 
   balanced-match@4.0.4: {}
 
+  base64url@0.0.6: {}
+
   baseline-browser-mapping@2.11.44: {}
 
   brace-expansion@1.1.22:
@@ -3498,12 +3524,25 @@ snapshots:
 
   json5@2.2.3: {}
 
+  jsonwebtoken@1.3.0:
+    dependencies:
+      jws: 0.2.6
+
   jsx-ast-utils@3.3.5:
     dependencies:
       array-includes: 3.2.1
       array.prototype.flat: 1.3.3
       object.assign: 4.1.7
       object.values: 1.2.1
+
+  jwa@0.0.1:
+    dependencies:
+      base64url: 0.0.6
+
+  jws@0.2.6:
+    dependencies:
+      base64url: 0.0.6
+      jwa: 0.0.1
 
   keyv@5.6.0:
     dependencies:
@@ -3604,6 +3643,8 @@ snapshots:
       brace-expansion: 1.1.22
 
   minimist@1.2.8: {}
+
+  momentjs@1.1.17: {}
 
   ms@2.1.3: {}
 
